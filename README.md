@@ -5,11 +5,14 @@
 <img src="images/korta-kurapika.gif" alt="Kurapika animation" width="100%" />
 
 </div>
+
+<img src="images/chains-korta-ezgif.com-crop.gif" alt="Chain divider" width="100%" />
+
+## 💫 About me
+
 <br/>
 
 **I build intelligent applications and data-driven solutions that turn complex problems into practical innovations.**
-
-## 💫 About me
 
 <img src="images/about.gif" alt="Profile summary: AI and data professional in Riyadh" width="100%" />
 
@@ -24,7 +27,6 @@
 <a href="https://manar-k.github.io/My-Portfolio/"><img src="images/project-medad.gif" alt="Medad Arabic Calligraphy AI Platform" width="49%" /></a>
 <a href="https://manar-k.github.io/My-Portfolio/"><img src="images/project-turnover.gif" alt="Employee Turnover Prediction" width="49%" /></a>
 
-
 </div>
 
 <img src="images/chains-korta-ezgif.com-crop.gif" alt="Chain divider" width="100%" />
@@ -36,19 +38,16 @@
 <img src="images/chains-korta-ezgif.com-crop.gif" alt="Chain divider" width="100%" />
 
 ## 📊 GitHub activity
-<p align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Manar-k&show_icons=true&hide_border=true&bg_color=19080D&title_color=FF8298&text_color=F3DDE2&icon_color=F04B6B" alt="Manar's GitHub statistics" />{=html}
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manar-k&layout=compact&hide_border=true&bg_color=19080D&title_color=FF8298&text_color=F3DDE2" alt="Most used programming languages" />{=html}
-</p>
-
 <div align="center">
+  <img height="165"
+    src="https://github-stats-extended.vercel.app/api?username=Manar-k&show_icons=true&hide_border=true&bg_color=19080D&title_color=FF8298&text_color=F3DDE2&icon_color=F04B6B"
+    alt="Manar's GitHub Statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Manar-k&show_icons=true&hide_border=true&bg_color=19080D&title_color=FF8298&text_color=F3DDE2&icon_color=F04B6B" alt="Manar's GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manar-k&layout=compact&hide_border=true&bg_color=19080D&title_color=FF8298&text_color=F3DDE2" alt="Most used programming languages" />
-
+  <img height="165"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Manar-k&layout=compact&hide_border=true&bg_color=19080D&title_color=FF8298&text_color=F3DDE2"
+    alt="Most Used Languages" />
 </div>
+
 <img src="images/chains-korta-ezgif.com-crop.gif" alt="Chain divider" width="100%" />
 
 ## 📬 Let’s connect
