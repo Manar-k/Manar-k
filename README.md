@@ -29,7 +29,7 @@
 
 </div>
 
-<img src="images/chains-korta-ezgif.com-crop.gif" alt="Chain divider" width="100%" />
+
 
 ## 🧰 Tools I build with
 
