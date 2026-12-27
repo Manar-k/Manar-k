@@ -60,6 +60,14 @@
 
 <sub>Built with curiosity, data, and intelligent systems.</sub>
 
-<img src="https://komarev.com/ghpvc/?username=Manar-k&color=7A1228" alt="Profile views" />
+<!-- <img src="https://komarev.com/ghpvc/?username=Manar-k&color=7A1228" alt="Profile views" /> -->
+
+<p align="center">
+  <img
+    src="https://github-profile-counter.manar-khamees.workers.dev//?username=Manar-k"
+    alt="GitHub Profile Views"
+  />
+</p>
+
 
 </div>
